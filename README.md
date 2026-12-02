@@ -1,5 +1,7 @@
 # Windows image build examples
 
+> **Maintenance status:** Historical examples. Retained for reference and no longer actively maintained.
+
 [Office365ProPlusRDS.xml](Office365ProPlusRDS.xml) is a historical Office Deployment Tool configuration for installing 64-bit Microsoft 365 Apps on a shared Remote Desktop Services image.
 
 | Area | Configured behaviour |
